@@ -1,9 +1,9 @@
 class Quickspaces < Formula
   desc "Switch macOS Spaces with Control and the arrow keys"
   homepage "https://github.com/HenryNguyen5/QuickSpaces"
-  url "https://github.com/HenryNguyen5/QuickSpaces/archive/0e956b1279d3ffdc205e56bfd73427a0ca50f64a.tar.gz"
-  version "1.0.0"
-  sha256 "851d00861df01a14a536d3e05de1221995ad1082f938a388293281b72cda2586"
+  url "https://github.com/HenryNguyen5/QuickSpaces/archive/dce25476523070ef897af018d84b99bff4263966.tar.gz"
+  version "1.0.1"
+  sha256 "e95bbcaea8f56d99c38a7815b444273d73c2efa9d25b98b8471d937befbacf6a"
   license "MIT"
 
   depends_on macos: :sonoma
